@@ -1,3 +1,5 @@
+- [FAS Pepper User Guide](wiki/FAS-Pepper-User-Guide)
+
 - [User Research](#)
   - [Stephanie](wiki/User-Research-Stephanie)
   - [Eva](wiki/User-Research-Eva)
